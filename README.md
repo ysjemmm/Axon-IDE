@@ -203,7 +203,7 @@ npm run watch          # 另开终端用 ./scripts/code.sh 启动
 
 ## 📄 License
 
-[MIT](LICENSE.txt)
+[MITNC](LICENSE.txt)
 
 ## 生态链接
 
